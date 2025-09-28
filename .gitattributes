@@ -1,2 +1,46 @@
+# =========================
+# Git Attributes for Java / Spring Boot Project
+# =========================
+
+# Maven Wrapper
 /mvnw text eol=lf
 *.cmd text eol=crlf
+
+# Java source code - always LF
+*.java text eol=lf
+
+# Config files - always LF
+*.xml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.properties text eol=lf
+
+# Documentation - always LF
+*.md text eol=lf
+*.txt text eol=lf
+
+# Shell scripts - LF
+*.sh text eol=lf
+
+# Batch files (Windows) - CRLF
+*.bat text eol=crlf
+
+# Binary files - no EOL conversion
+*.jar binary
+*.war binary
+*.ear binary
+*.class binary
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.zip binary
+*.gz binary
+*.tar binary
+*.7z binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
